@@ -1,3 +1,10 @@
+<script lang="ts">
+    import { defineComponent } from 'vue';
+    export default defineComponent({
+        name: 'UsersForm'
+    });
+</script>
+
 <script setup lang="ts">
     import { ref, watch } from 'vue';
     import { User, NewUser } from '../types/user';
