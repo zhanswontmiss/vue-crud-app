@@ -2,11 +2,33 @@
 
 Реализован интерфейс для управления списком пользователей. Проект включает в себя полноценный CRUD-функционал (Create, Read, Update, Delete) с использованием мокового API (Mock API) для имитации работы реального сервера.
 
+## Использованный стек (Tech Stack)
+
+![Vue.js](https://img.shields.io/badge/Vue_3_Composition_API-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
+![TypeScript](https://img.shields.io/badge/TypeScript_5-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS_v4-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite_6-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
+
+---
+
 ## Запуск проекта (Getting Started)
 
-1. Клонируйте репозиторий: `git clone <url>`
-2. Установите зависимости: `bun install`
-3. Запустите dev-сервер: `bun run dev`
+Для запуска проекта локально на вашей машине, убедитесь, что у вас установлен `bun` (или другой пакетный менеджер, например `npm`/`yarn`). Выполните следующие команды в терминале:
+
+1. Клонируйте репозиторий:
+```bash
+git clone https://github.com/zhanswontmiss/vue-crud-app`
+cd vue-crud-app
+```
+2. Установите зависимости:
+```bash
+bun install
+```
+3. Запустите dev-сервер:
+
+```bash
+bun run dev`
+```
 
 ---
 
