@@ -17,7 +17,7 @@
 
 1. Клонируйте репозиторий:
 ```bash
-git clone https://github.com/zhanswontmiss/vue-crud-app`
+git clone https://github.com/zhanswontmiss/vue-crud-app
 cd vue-crud-app
 ```
 2. Установите зависимости:
