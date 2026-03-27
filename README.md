@@ -27,7 +27,7 @@ bun install
 3. Запустите dev-сервер:
 
 ```bash
-bun run dev`
+bun run dev
 ```
 
 ---
